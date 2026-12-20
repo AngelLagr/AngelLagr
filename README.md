@@ -6,7 +6,7 @@
   - PyTorch, Keras/Tensorflow, MPI, OpenMP ...
   - And a bunch of AI structure like AutoEncoders, CLIP, transformers, Deep Q-Learning, CNN, ...
 ---
-- 🤖 I'm learning Math usages for Computer Science and the Python libraries used in AI in order to do my PhD in these fields !
+- 🤖 I'm learning Math usages for Computer Science and the Python libraries used in AI!
 - 📫 How to reach me on :
 -     Linkedin : linkedin.com/in/angel-lagrange-3bba34250
 -     Email : angellagrange.contact@gmail.com
